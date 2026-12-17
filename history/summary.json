@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/thermaz.online.ico",
     "slug": "thermal",
     "status": "down",
-    "uptime": "83.70%",
+    "uptime": "83.67%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 110,
-    "timeDay": 64,
-    "timeWeek": 55,
-    "timeMonth": 62,
-    "timeYear": 83,
+    "timeDay": 48,
+    "timeWeek": 54,
+    "timeMonth": 61,
+    "timeYear": 82,
     "dailyMinutesDown": {
-      "2026-12-16": 692,
+      "2026-12-17": 327,
+      "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -379,8 +380,7 @@
       "2025-12-21": 1440,
       "2025-12-20": 1440,
       "2025-12-19": 1440,
-      "2025-12-18": 1440,
-      "2025-12-17": 1440
+      "2025-12-18": 1440
     }
   },
   {
@@ -413,9 +413,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 80,
-    "timeDay": 72,
+    "timeDay": 46,
     "timeWeek": 50,
-    "timeMonth": 58,
+    "timeMonth": 57,
     "timeYear": 76,
     "dailyMinutesDown": {}
   }
